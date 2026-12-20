@@ -4,6 +4,12 @@
 
 Coeus presents a drone-based electrical infrastructure monitoring and talent solutions concept. The public repository implements the website and its user interface; it does not establish that the advertised AI, drone, IoT or SAP systems are implemented.
 
+## Browser checks
+
+[Open the Coeus site](https://coeus-weld.vercel.app/). Visit `/#/careers`, reload, then navigate to `/#/talent-solutions`. Compare a first visit with a second visit to check the loading screen.
+
+The Node 24 production build succeeded. ESLint reported 73 errors and five warnings. Resolve those findings before treating lint as a release gate.
+
 ## Frontend architecture
 
 ```mermaid
@@ -52,6 +58,6 @@ The manifest includes a GitHub Pages deployment script. Review its target before
 
 Hash-based routing is suitable for a static host. The first-visit flag is stored in localStorage; failure to access storage falls back to skipping the loader. Animated components and local media create the visual presentation.
 
-This is documentation of the public frontend only, not an assessment of any separate private backend. Build, accessibility and browser checks were not executed for this update. See [design improvement notes](DESIGN_IMPROVEMENTS.md) for proposed enhancements.
+This is documentation of the public frontend only, not an assessment of any separate private backend. Accessibility and browser behavior still require review. See [design improvement notes](DESIGN_IMPROVEMENTS.md) for proposed enhancements.
 
-**Author:** [Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7)
+[Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7) · [LinkedIn](https://www.linkedin.com/in/lokeshkannarajaram/) · [Portfolio](https://lokeshkanna7.github.io/Lokesh-kanna-rajaram/)
